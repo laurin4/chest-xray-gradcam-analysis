@@ -1,0 +1,24 @@
+Fine-tuning summary
+Base weights: densenet121-res224-nih
+Epochs: 12
+Learning rate: 0.0005
+Validation split: 0.1
+Patience: 5
+Train samples: 8000
+Test samples: 2000
+Test split: 0.2
+Train last DenseNet block: True
+Use pos_weight: True
+Augment train images: True
+Epoch 1: train_loss=1.051295, val_loss=1.033345
+Epoch 2: train_loss=1.044306, val_loss=1.033243
+Epoch 3: train_loss=1.042078, val_loss=1.039084
+Epoch 4: train_loss=1.041242, val_loss=1.050441
+Epoch 5: train_loss=1.039822, val_loss=1.037917
+Epoch 6: train_loss=1.038103, val_loss=1.043009
+Epoch 7: train_loss=1.036170, val_loss=1.031666
+Epoch 8: train_loss=1.033257, val_loss=1.038113
+Epoch 9: train_loss=1.030532, val_loss=1.035683
+Epoch 10: train_loss=1.026500, val_loss=1.034723
+Epoch 11: train_loss=1.022363, val_loss=1.033615
+Epoch 12: train_loss=1.019086, val_loss=1.032479

@@ -1,0 +1,9 @@
+image,gt_labels,top_pred_label,top_pred_prob
+00006604_002.png,No Finding,Infiltration,0.6292
+00008570_001.png,No Finding,Fibrosis,0.6227
+00006630_001.png,No Finding,Infiltration,0.6238
+00006617_000.png,No Finding,Fibrosis,0.6268
+00006588_004.png,No Finding,Nodule,0.6028
+00007093_010.png,Atelectasis,Infiltration,0.6276
+00008919_001.png,Pneumothorax,Infiltration,0.6287
+00006626_006.png,Effusion,Effusion,0.6934
